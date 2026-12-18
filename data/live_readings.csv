@@ -1,0 +1,68 @@
+station,parameter,value,time_utc
+"Bhumkar Nagar, Pune - IITM",co,790,12/18/2026 9:00
+"Bhumkar Nagar, Pune - IITM",no2,70.91,12/18/2026 9:00
+"Bhumkar Nagar, Pune - IITM",o3,50,12/18/2026 9:00
+"Bhumkar Nagar, Pune - IITM",pm10,262.79,12/18/2026 9:00
+"Bhumkar Nagar, Pune - IITM",pm25,90.91,12/18/2026 9:00
+"Dhankawadi, Pune - IITM",no2,29.73,12/18/2026 9:00
+"Dhankawadi, Pune - IITM",pm10,151.77,12/18/2026 9:00
+"Dhankawadi, Pune - IITM",pm25,46.13,12/18/2026 9:00
+"Hadapsar, Pune - IITM",co,980,12/18/2026 9:00
+"Hadapsar, Pune - IITM",no2,76.69,12/18/2026 9:00
+"Hadapsar, Pune - IITM",o3,48,12/18/2026 9:00
+"Hadapsar, Pune - IITM",pm10,120.1,12/18/2026 9:00
+"Hadapsar, Pune - IITM",pm25,64.6,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",co,780,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",no2,28.48,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",o3,68.52,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",pm10,97.14,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",pm25,45.61,12/18/2026 9:00
+"Katraj Dairy, Pune - MPCB",so2,2.85,12/18/2026 9:00
+"Panchawati_Pashan, Pune - IITM",co,660,12/18/2026 9:00
+"Panchawati_Pashan, Pune - IITM",no2,14.43,12/18/2026 9:00
+"Panchawati_Pashan, Pune - IITM",o3,68,12/18/2026 9:00
+"Panchawati_Pashan, Pune - IITM",pm10,135.3,12/18/2026 9:00
+"Panchawati_Pashan, Pune - IITM",pm25,50.8,12/18/2026 9:00
+"Revenue Colony-Shivajinagar, Pune - IITM",no2,64.26,12/18/2026 9:00
+"Revenue Colony-Shivajinagar, Pune - IITM",o3,89.78,12/18/2026 9:00
+"Revenue Colony-Shivajinagar, Pune - IITM",pm10,157.59,12/18/2026 9:00
+"Revenue Colony-Shivajinagar, Pune - IITM",pm25,55.12,12/18/2026 9:00
+"Revenue Colony-Shivajinagar, Pune - IITM",so2,27.15,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",co,830,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",no2,10,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",o3,85.87,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",pm10,114.3,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",pm25,52.54,12/18/2026 9:00
+"Savitribai Phule Pune University, Pune - MPCB",so2,5.73,12/18/2026 9:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",co,530,12/18/2026 9:15
+"Gavalinagar, Pimpri Chinchwad - MPCB",no2,3.09,12/18/2026 9:15
+"Gavalinagar, Pimpri Chinchwad - MPCB",o3,69.09,12/18/2026 9:15
+"Gavalinagar, Pimpri Chinchwad - MPCB",pm10,211.13,12/18/2026 9:15
+"Gavalinagar, Pimpri Chinchwad - MPCB",pm25,89.41,12/18/2026 9:15
+"Gavalinagar, Pimpri Chinchwad - MPCB",so2,2.21,12/18/2026 9:15
+"Mhada Colony, Pune - IITM",co,520,12/18/2026 9:15
+"Mhada Colony, Pune - IITM",no2,60.73,12/18/2026 9:15
+"Mhada Colony, Pune - IITM",o3,65,12/18/2026 9:15
+"Mhada Colony, Pune - IITM",pm10,153.03,12/18/2026 9:15
+"Mhada Colony, Pune - IITM",pm25,67.59,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",co,760,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",no2,78.72,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",o3,60.75,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm10,106.39,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm25,30.5,12/18/2026 9:15
+"Park Street Wakad, Pimpri Chinchwad - MPCB",so2,8.5,12/18/2026 9:15
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",no2,14.88,12/18/2026 9:15
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",o3,45,12/18/2026 9:15
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm10,132.26,12/18/2026 9:15
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm25,37.7,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",co,680,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",no2,43.56,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",o3,58.43,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",pm10,113.48,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",pm25,49.99,12/18/2026 9:15
+"Thergaon, Pimpri Chinchwad - MPCB",so2,2.92,12/18/2026 9:15
+"Transport Nagar-Nigdi, Pune - IITM",co,960,12/18/2026 9:15
+"Transport Nagar-Nigdi, Pune - IITM",no2,56.03,12/18/2026 9:15
+"Transport Nagar-Nigdi, Pune - IITM",o3,53,12/18/2026 9:15
+"Transport Nagar-Nigdi, Pune - IITM",pm10,187.26,12/18/2026 9:15
+"Transport Nagar-Nigdi, Pune - IITM",pm25,63.56,12/18/2026 9:15
