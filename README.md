@@ -2,7 +2,7 @@
 
 Live air quality for Pune, built from CPCB monitoring-station data. The AQI is computed with India's CPCB formula, the dashboard shows which pollutant drives the number, and it gives health guidance for four user profiles. Readings refresh every hour with no server to maintain.
 
-**Live app:** (https://pune-air-quality.streamlit.app/)
+**Live app:** YOUR_APP_LINK
 
 ![Dashboard screenshot](docs/screenshot.png)
 
@@ -38,7 +38,14 @@ A scheduled GitHub Actions workflow runs `collect_hourly.py` every hour, appends
 
 ## Forecast
 
-The dashboard shows tomorrow's daily average as the average of the past 24 hours, with a typical error of 16 AQI points. I tested Ridge regression, SVR and a random forest against a "tomorrow equals today" baseline on a 98-day hold-out period (September to mid-December 2026). None of them beat it (mean absolute error 16.2 for the baseline against 16.6 to 18.6 for the models), so the dashboard reports the baseline with its measured error instead of presenting an unvalidated model.
+The dashboard shows tomorrow's daily average as the average of the past 24 hours, with a typical error of 16 AQI points. That figure was measured on September to December 2026, and the error is smaller in the monsoon months.
+
+I tested whether a model could do better, in two experiments:
+
+1. **Single hold-out period.** Ridge regression, SVR and a random forest were compared with a "tomorrow equals today" baseline over 98 days (September to mid-December 2026). None beat it: the baseline's mean absolute error was 16.2 AQI points, against 16.6 to 18.6 for the models.
+2. **Does weather help?** Ridge and a random forest were compared with the baseline over five rolling 60-day test periods (628 usable days, February 2025 to December 2026) under three input sets: AQI history only, history plus today's weather, and history plus tomorrow's actual weather. The last one is an optimistic upper bound, because real forecasts are imperfect. None beat the baseline either: its mean absolute error was 11.9 AQI points, against 12.0 to 12.5 for the models.
+
+So the dashboard reports the baseline with its measured error instead of presenting a model that adds no accuracy. This was tested with one grid point, daily averages and under two years of data, so it shows that weather did not help in this setup, not that it never could. The second experiment is in `forecast_test.py`.
 
 ## Limitations
 
@@ -70,9 +77,12 @@ streamlit run app_live.py
 | `collect_hourly.py` | Fetches and stores the latest readings |
 | `health_risk_engine.py` | Profile-based health guidance |
 | `data/live_readings.csv` | Rolling 7-day readings, updated hourly by the workflow |
-| `pune_daily_aqi.csv` | Daily AQI history used for the 30-day chart |
+| `pune_daily_aqi.csv` | Daily AQI history used for the 30-day chart and the forecast experiments |
+| `forecast_test.py` | Experiment: does weather help predict next-day AQI? |
 | `.github/workflows/collect.yml` | Hourly data collection job |
 
 ## Data and credits
 
 Station data: Central Pollution Control Board (CPCB), India, accessed through [OpenAQ](https://openaq.org). AQI breakpoints: CPCB National Air Quality Index.
+
+Weather data for the forecast experiment: [Open-Meteo.com](https://open-meteo.com), licensed CC BY 4.0.
