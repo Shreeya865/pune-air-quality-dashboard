@@ -889,3 +889,75 @@ station,parameter,value,time_utc
 "Savta Mali Nagar, Pimpri-Chinchwad - IITM",no2,66.1,2026-12-21 20:15:00
 "Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm10,384.48,2026-12-21 20:15:00
 "Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm25,200.88,2026-12-21 20:15:00
+"Bhosari, Pune - IITM",co,4790.0,2026-12-22 01:45:00
+"Bhosari, Pune - IITM",no2,69.37,2026-12-22 01:45:00
+"Bhosari, Pune - IITM",pm10,324.05,2026-12-22 01:45:00
+"Bhosari, Pune - IITM",pm25,168.16,2026-12-22 01:45:00
+"Bhumkar Nagar, Pune - IITM",co,1800.0,2026-12-22 02:00:00
+"Bhumkar Nagar, Pune - IITM",no2,88.71,2026-12-22 02:00:00
+"Bhumkar Nagar, Pune - IITM",o3,9.98,2026-12-22 02:00:00
+"Bhumkar Nagar, Pune - IITM",pm10,203.35,2026-12-22 02:00:00
+"Bhumkar Nagar, Pune - IITM",pm25,123.43,2026-12-22 02:00:00
+"Dhankawadi, Pune - IITM",co,1150.0,2026-12-22 02:00:00
+"Dhankawadi, Pune - IITM",no2,37.8,2026-12-22 02:00:00
+"Dhankawadi, Pune - IITM",pm10,284.23,2026-12-22 02:00:00
+"Dhankawadi, Pune - IITM",pm25,123.46,2026-12-22 02:00:00
+"Mhada Colony, Pune - IITM",co,40.0,2026-12-22 02:00:00
+"Mhada Colony, Pune - IITM",no2,43.02,2026-12-22 02:00:00
+"Mhada Colony, Pune - IITM",o3,2.0,2026-12-22 02:00:00
+"Mhada Colony, Pune - IITM",pm10,261.53,2026-12-22 02:00:00
+"Mhada Colony, Pune - IITM",pm25,110.46,2026-12-22 02:00:00
+"Panchawati_Pashan, Pune - IITM",co,580.0,2026-12-22 02:00:00
+"Panchawati_Pashan, Pune - IITM",no2,25.29,2026-12-22 02:00:00
+"Panchawati_Pashan, Pune - IITM",o3,6.0,2026-12-22 02:00:00
+"Panchawati_Pashan, Pune - IITM",pm10,136.7,2026-12-22 02:00:00
+"Panchawati_Pashan, Pune - IITM",pm25,86.7,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",co,1530.0,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",no2,68.89,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",o3,1.0,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",pm10,175.69,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",pm25,92.56,2026-12-22 02:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM",so2,8.16,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",co,1870.0,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",no2,12.95,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",o3,0.48,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",pm10,214.17,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",pm25,73.81,2026-12-22 02:00:00
+"Savitribai Phule Pune University, Pune - MPCB",so2,2.52,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",co,2050.0,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",no2,81.28,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",o3,2.17,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",pm10,182.56,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",pm25,118.59,2026-12-22 02:00:00
+"Thergaon, Pimpri Chinchwad - MPCB",so2,1.09,2026-12-22 02:00:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",co,1570.0,2026-12-22 02:15:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",no2,123.32,2026-12-22 02:15:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",o3,1.02,2026-12-22 02:15:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",pm10,207.01,2026-12-22 02:15:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",pm25,113.84,2026-12-22 02:15:00
+"Gavalinagar, Pimpri Chinchwad - MPCB",so2,0.28,2026-12-22 02:15:00
+"Hadapsar, Pune - IITM",co,3420.0,2026-12-22 02:15:00
+"Hadapsar, Pune - IITM",no2,71.87,2026-12-22 02:15:00
+"Hadapsar, Pune - IITM",o3,1.0,2026-12-22 02:15:00
+"Hadapsar, Pune - IITM",pm10,298.6,2026-12-22 02:15:00
+"Hadapsar, Pune - IITM",pm25,199.0,2026-12-22 02:15:00
+"Katraj Dairy, Pune - MPCB",co,1330.0,2026-12-22 02:15:00
+"Katraj Dairy, Pune - MPCB",o3,13.47,2026-12-22 02:15:00
+"Katraj Dairy, Pune - MPCB",pm10,153.19,2026-12-22 02:15:00
+"Katraj Dairy, Pune - MPCB",pm25,71.17,2026-12-22 02:15:00
+"Katraj Dairy, Pune - MPCB",so2,3.3,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",co,1410.0,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",no2,88.53,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",o3,5.77,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm10,140.89,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm25,47.88,2026-12-22 02:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",so2,3.39,2026-12-22 02:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",co,1980.0,2026-12-22 02:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",no2,50.06,2026-12-22 02:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm10,223.48,2026-12-22 02:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm25,122.39,2026-12-22 02:15:00
+"Transport Nagar-Nigdi, Pune - IITM",co,2050.0,2026-12-22 02:15:00
+"Transport Nagar-Nigdi, Pune - IITM",no2,159.04,2026-12-22 02:15:00
+"Transport Nagar-Nigdi, Pune - IITM",o3,4.0,2026-12-22 02:15:00
+"Transport Nagar-Nigdi, Pune - IITM",pm10,179.15,2026-12-22 02:15:00
+"Transport Nagar-Nigdi, Pune - IITM",pm25,92.43,2026-12-22 02:15:00
