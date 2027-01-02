@@ -600,3 +600,63 @@ station,parameter,value,time_utc
 "Transport Nagar-Nigdi, Pune - IITM",o3,9.1,2027-01-01 22:15:00
 "Transport Nagar-Nigdi, Pune - IITM",pm10,152.03,2027-01-01 22:15:00
 "Transport Nagar-Nigdi, Pune - IITM",pm25,64.96,2027-01-01 22:15:00
+"Bhosari, Pune - IITM",co,40.0,2027-01-02 03:45:00
+"Bhosari, Pune - IITM",no2,51.45,2027-01-02 03:45:00
+"Bhosari, Pune - IITM",o3,35.97,2027-01-02 03:45:00
+"Bhosari, Pune - IITM",pm10,187.3,2027-01-02 03:45:00
+"Bhosari, Pune - IITM",pm25,108.17,2027-01-02 03:45:00
+"Bhumkar Nagar, Pune - IITM",co,2420.0,2027-01-02 04:00:00
+"Bhumkar Nagar, Pune - IITM",no2,61.36,2027-01-02 04:00:00
+"Bhumkar Nagar, Pune - IITM",o3,3.26,2027-01-02 04:00:00
+"Bhumkar Nagar, Pune - IITM",pm10,214.42,2027-01-02 04:00:00
+"Bhumkar Nagar, Pune - IITM",pm25,141.69,2027-01-02 04:00:00
+"Dhankawadi, Pune - IITM",co,1830.0,2027-01-02 04:00:00
+"Dhankawadi, Pune - IITM",no2,25.91,2027-01-02 04:00:00
+"Dhankawadi, Pune - IITM",pm10,159.96,2027-01-02 04:00:00
+"Dhankawadi, Pune - IITM",pm25,78.27,2027-01-02 04:00:00
+"Hadapsar, Pune - IITM",co,790.0,2027-01-02 04:00:00
+"Hadapsar, Pune - IITM",no2,45.91,2027-01-02 04:00:00
+"Hadapsar, Pune - IITM",o3,8.0,2027-01-02 04:00:00
+"Hadapsar, Pune - IITM",pm10,137.7,2027-01-02 04:00:00
+"Hadapsar, Pune - IITM",pm25,103.1,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",co,750.0,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",no2,20.5,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",o3,29.76,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",pm10,90.07,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",pm25,45.99,2027-01-02 04:00:00
+"Katraj Dairy, Pune - MPCB",so2,2.97,2027-01-02 04:00:00
+"Panchawati_Pashan, Pune - IITM",co,1000.0,2027-01-02 04:00:00
+"Panchawati_Pashan, Pune - IITM",no2,40.78,2027-01-02 04:00:00
+"Panchawati_Pashan, Pune - IITM",o3,22.97,2027-01-02 04:00:00
+"Panchawati_Pashan, Pune - IITM",pm10,157.9,2027-01-02 04:00:00
+"Panchawati_Pashan, Pune - IITM",pm25,45.4,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",co,970.0,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",no2,14.57,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",o3,18.32,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",pm10,113.19,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",pm25,53.92,2027-01-02 04:00:00
+"Savitribai Phule Pune University, Pune - MPCB",so2,1.91,2027-01-02 04:00:00
+"Mhada Colony, Pune - IITM",co,40.0,2027-01-02 04:15:00
+"Mhada Colony, Pune - IITM",no2,45.58,2027-01-02 04:15:00
+"Mhada Colony, Pune - IITM",o3,34.33,2027-01-02 04:15:00
+"Mhada Colony, Pune - IITM",pm10,215.89,2027-01-02 04:15:00
+"Mhada Colony, Pune - IITM",pm25,82.06,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",co,850.0,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",no2,54.94,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",o3,21.72,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm10,132.05,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",pm25,52.36,2027-01-02 04:15:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB",so2,3.22,2027-01-02 04:15:00
+"Revenue Colony-Shivajinagar, Pune - IITM",co,0.0,2027-01-02 04:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm10,88.47,2027-01-02 04:15:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",pm25,87.11,2027-01-02 04:15:00
+"Thergaon, Pimpri Chinchwad - MPCB",co,550.0,2027-01-02 04:15:00
+"Thergaon, Pimpri Chinchwad - MPCB",no2,45.59,2027-01-02 04:15:00
+"Thergaon, Pimpri Chinchwad - MPCB",o3,29.81,2027-01-02 04:15:00
+"Thergaon, Pimpri Chinchwad - MPCB",pm10,125.05,2027-01-02 04:15:00
+"Thergaon, Pimpri Chinchwad - MPCB",so2,2.13,2027-01-02 04:15:00
+"Transport Nagar-Nigdi, Pune - IITM",co,1170.0,2027-01-02 04:15:00
+"Transport Nagar-Nigdi, Pune - IITM",no2,66.13,2027-01-02 04:15:00
+"Transport Nagar-Nigdi, Pune - IITM",o3,35.42,2027-01-02 04:15:00
+"Transport Nagar-Nigdi, Pune - IITM",pm10,159.98,2027-01-02 04:15:00
+"Transport Nagar-Nigdi, Pune - IITM",pm25,68.54,2027-01-02 04:15:00
